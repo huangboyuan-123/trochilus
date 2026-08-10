@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+*.spec.bak
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model weights (large files, distributed separately)
+weights/*.onnx
+weights/*.pt
+weights/*.pth
+weights/*.zip
+weights/buffalo_l/
+weights/arcface_r100_v1/
+!weights/.gitkeep
+
+# Database
+data/*.db
+data/*.sqlite
+
+# Logs
+logs/
+*.log
+
+# Output
+output/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# PyInstaller
+dist/
+build/

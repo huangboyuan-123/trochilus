@@ -1,0 +1,37 @@
+# ============================================================
+# Trochilus Dependencies — Python 3.9 (Windows)
+# All packages available as pre-built wheels — no C++ compiler needed.
+# ============================================================
+
+# Numerical
+numpy>=1.24.0,<2.0.0
+scipy>=1.10.0,<1.14.0
+
+# Deep Learning (PyTorch)
+torch>=2.0.0,<2.5.0
+torchvision>=0.15.0,<0.20.0
+
+# ONNX Runtime (ArcFace model inference — no insightface needed)
+onnxruntime>=1.16.0,<1.20.0
+
+# Face Detection (MTCNN)
+facenet-pytorch==2.5.3
+
+# Image Processing
+opencv-python>=4.8.0,<4.11.0
+Pillow>=10.0.0,<11.0.0
+
+# Data Augmentation
+albumentations==2.0.8
+
+# Desktop UI
+PySide6>=6.5.0,<6.11.0
+
+# Utilities
+tqdm>=4.65.0
+
+# Packaging
+pyinstaller>=5.13.0
+
+# Testing
+pytest>=7.4.0
